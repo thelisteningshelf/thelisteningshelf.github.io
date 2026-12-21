@@ -1,0 +1,41 @@
+name: Unzip site
+
+on:
+  push:
+    paths:
+      - "site-all.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site-all.zip over repo, keep Google verification
+        run: |
+          set -e
+          mkdir -p /tmp/site
+          unzip -o site-all.zip -d /tmp/site
+          if [ ! -f /tmp/site/index.html ]; then
+            inner=$(find /tmp/site -maxdepth 2 -name index.html | head -1)
+            if [ -n "$inner" ]; then
+              src=$(dirname "$inner")
+              mv "$src"/* /tmp/site/ 2>/dev/null || true
+            fi
+          fi
+          cp google74b917acaac6011a.html /tmp/google-verify.html
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -a /tmp/site/. .
+          cp /tmp/google-verify.html google74b917acaac6011a.html
+          rm -f site-all.zip
+          rm -rf .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish no listen bar zip (extract site-all.zip, keep Google verification)" || echo "nothing to commit"
+          git push
+
