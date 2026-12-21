@@ -5,157 +5,40 @@
 <meta property="og:description" content="TDAH Adulto, Sem Rótulos — Português (Brasil) audiobooks from The Listening Shelf, with free first chapter and complete series where available."><meta property="og:url" content="https://thelisteningshelf.github.io/pt/tdah-adulto-sem-rotulos/"><meta property="og:image" content="https://thelisteningshelf.github.io/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#5F7055"><link rel="icon" href="../../assets/logo.png"><link rel="alternate" hreflang="en" href="https://thelisteningshelf.github.io/en/"><link rel="alternate" hreflang="fr" href="https://thelisteningshelf.github.io/fr/"><link rel="alternate" hreflang="pt" href="https://thelisteningshelf.github.io/pt/"><link rel="alternate" hreflang="es" href="https://thelisteningshelf.github.io/es/"><link rel="alternate" hreflang="x-default" href="https://thelisteningshelf.github.io/">
 <style>
-:root{
---cream:#FAF3E7;--paper:#FFFDF8;--sage:#5F7055;--sage-dark:#4C5D44;--banner:#7A8B6F;
---ink:#263440;--body:#5A5955;--line:#E3D9C4;--sage-tint:#E9EDE2;--white:#fff;
---serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
---sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
---pad:clamp(20px,5.5vw,80px);--radius:18px;
---shadow-sm:0 2px 10px rgba(38,52,64,.07);--shadow-md:0 14px 34px rgba(38,52,64,.14);
---shadow-lg:0 30px 64px rgba(38,52,64,.22);--ease:cubic-bezier(.22,.61,.36,1)}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--body);font-family:var(--sans);
-font-size:16.5px;line-height:1.65;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
-::selection{background:var(--sage);color:var(--white)}
-a{color:inherit;text-decoration:none}
-a:visited{text-decoration:none}
-img{max-width:100%;height:auto;display:block}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:16px;top:-64px;z-index:50;background:var(--ink);color:var(--white);
-padding:12px 20px;border-radius:999px;font-weight:700;transition:top .2s var(--ease)}
-.skip:focus{top:14px;color:var(--white)}
-/* header */
-header{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;
-justify-content:space-between;gap:10px 24px;padding:14px var(--pad);
-background:rgba(250,243,231,.92);backdrop-filter:blur(14px) saturate(1.2);
--webkit-backdrop-filter:blur(14px) saturate(1.2);
-box-shadow:0 6px 24px rgba(38,52,64,.06)}
-header>a{display:inline-flex;align-items:center;min-height:44px;border-radius:10px}
-header img{height:50px;width:auto}
-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
-nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;
-background:var(--sage);color:var(--white);font-weight:700;font-size:14.5px;line-height:1.2;
-box-shadow:var(--shadow-sm);transition:background .18s var(--ease),transform .18s var(--ease)}
-nav a:hover{background:var(--sage-dark);color:var(--white);transform:translateY(-1px)}
-nav a[aria-current="page"]{background:var(--ink);color:var(--white);
-box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),var(--shadow-sm)}
-nav a:last-child{background:var(--ink)}
-nav a:last-child:hover{background:#1B2733}
-/* hero */
-.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1.12fr .88fr;
-gap:clamp(32px,5vw,72px);align-items:center;max-width:1440px;margin:0 auto;
-padding:clamp(52px,7vw,96px) var(--pad) clamp(60px,7vw,100px)}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-background:
-radial-gradient(720px 460px at 92% 8%,rgba(122,139,111,.28),transparent 65%),
-radial-gradient(560px 380px at -6% 108%,rgba(95,112,85,.16),transparent 65%)}
-.hero>div,.hero>img{position:relative;z-index:1}
-h1{font-family:var(--serif);font-weight:600;color:var(--sage);letter-spacing:-.015em;
-font-size:clamp(44px,6.2vw,80px);line-height:1.02;margin:0 0 22px;text-wrap:balance}
-.hero p{font-size:clamp(18px,2vw,21px);line-height:1.55;max-width:32em;margin:0 0 8px}
-.hero>img{width:100%;max-width:440px;justify-self:center;border-radius:14px;
-border:1px solid rgba(38,52,64,.12);box-shadow:var(--shadow-lg);transform:rotate(1.6deg);
-transition:transform .35s var(--ease)}
-.hero>img:hover{transform:rotate(0) translateY(-4px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;
-padding:14px 28px;margin:18px 12px 0 0;border-radius:999px;background:var(--sage);
-color:var(--white);font-weight:700;font-size:15.5px;line-height:1.25;box-shadow:var(--shadow-md);
-transition:background .18s var(--ease),transform .18s var(--ease),box-shadow .18s var(--ease)}
-.btn:hover{background:var(--sage-dark);color:var(--white);transform:translateY(-2px)}
-.btn.alt{background:rgba(255,253,248,.65);color:var(--ink);border:2px solid var(--sage);box-shadow:none}
-.btn.alt:hover{background:var(--sage);color:var(--white)}
-/* language bar */
-.langs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;
-padding:20px var(--pad);color:var(--white);font-weight:700;
-background:linear-gradient(92deg,var(--sage-dark),var(--sage) 46%,var(--banner))}
-.langs span{margin-right:4px}
-.langs a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;
-border:1.5px solid rgba(255,255,255,.75);color:var(--white);line-height:1.2;
-transition:background .18s var(--ease),color .18s var(--ease),transform .18s var(--ease)}
-.langs a:hover{background:var(--white);color:var(--sage-dark);transform:translateY(-1px)}
-/* sections + cards */
-section{max-width:1440px;margin:0 auto;padding:clamp(44px,5.5vw,72px) var(--pad)}
-section>h1{font-size:clamp(38px,5vw,62px);margin-bottom:6px}
-section>p{margin:0 0 18px}
-section>p>a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;
-border-radius:999px;background:var(--sage);color:var(--white);font-weight:700;font-size:14.5px;
-box-shadow:var(--shadow-sm);transition:background .18s var(--ease),transform .18s var(--ease)}
-section>p>a::before{content:"\2190 ";margin-right:8px;font-size:19px;line-height:1}
-section>p>a:hover{background:var(--sage-dark);color:var(--white);transform:translateY(-1px)}
-h2{font-family:var(--serif);font-weight:600;color:var(--sage);letter-spacing:-.01em;
-font-size:clamp(32px,4vw,48px);line-height:1.12;margin:0;display:flex;align-items:center;gap:22px}
-h2 a{color:var(--sage);border-radius:8px;transition:color .18s var(--ease)}
-h2 a:hover{color:var(--sage-dark)}
-.sub{max-width:44em;font-size:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(228px,100%),1fr));
-gap:26px;margin-top:34px;align-items:stretch}
-.card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-box-shadow:var(--shadow-sm);
-transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
-.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md)}
-.card:focus-within{box-shadow:var(--shadow-md),0 0 0 3px rgba(95,112,85,.45)}
-.card img{width:100%;aspect-ratio:1;object-fit:cover;background:var(--sage-tint);
-transition:transform .4s var(--ease)}
-.card:hover img{transform:scale(1.035)}
-.card>div{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
-.cat{align-self:flex-start;margin:0;padding:4px 11px;border-radius:999px;background:var(--sage-tint);
-color:var(--sage-dark);font-size:11.5px;font-weight:800;letter-spacing:.06em;
-text-transform:uppercase;line-height:1.45}
-.card h3{font-family:var(--serif);font-weight:600;color:var(--sage);
-font-size:20px;line-height:1.25;margin:12px 0 18px;text-wrap:balance}
-.card a{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;
-min-height:50px;padding:12px 16px;border-radius:999px;background:var(--sage);color:var(--white);
-font-weight:700;font-size:14.5px;line-height:1.3;text-align:center;
-transition:background .18s var(--ease)}
-.card a::before{content:"";flex:none;width:0;height:0;
-border-left:9px solid var(--white);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.card a:hover{background:var(--sage-dark);color:var(--white)}
-/* free chapter block */
-.free{position:relative;overflow:hidden;border-radius:28px;color:var(--white);
-padding:clamp(36px,5vw,58px);
-background:linear-gradient(120deg,var(--ink),var(--sage-dark) 58%,var(--sage));
-box-shadow:var(--shadow-lg)}
-.free>*{position:relative;z-index:1}
-.free h2{color:var(--white)}
-.free p{font-size:18px;max-width:40em;color:#F2EDE0}
-.free .btn.alt{background:transparent;color:var(--white);border-color:var(--white)}
-.free .btn.alt:hover{background:var(--white);color:var(--sage-dark)}
-/* footer */
-footer{background:var(--ink);color:#E9E4D4;padding:44px var(--pad) 50px}
-footer p{max-width:44em;margin:0 0 22px}
-footer a{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;margin:0 10px 10px 0;
-border-radius:999px;border:1.5px solid rgba(255,255,255,.55);color:var(--white);font-weight:700;
-font-size:14.5px;transition:background .18s var(--ease),color .18s var(--ease),transform .18s var(--ease)}
-footer a:hover{background:var(--white);color:var(--ink);transform:translateY(-1px)}
-@media(max-width:900px){
-.hero{grid-template-columns:1fr;padding-top:48px}
-.hero>img{max-width:380px;justify-self:start}
-nav{justify-content:flex-start}}
-@media(max-width:560px){
-body{font-size:16px}
-header{padding:12px 16px}
-header img{height:42px}
-nav a{padding:9px 14px;font-size:13.5px}
-.hero,section{padding-left:18px;padding-right:18px}
-.langs,footer{padding-left:18px;padding-right:18px}
-.grid{grid-template-columns:repeat(2,1fr);gap:16px}
-.card>div{padding:14px 14px 16px}
-.card h3{font-size:16.5px}
-.card a{font-size:13px;padding:11px 10px;gap:7px}
-.cat{font-size:10.5px}
-.btn{width:100%;margin-right:0}}
-@media(max-width:380px){.grid{grid-template-columns:1fr}}
-@media(hover:none){
-.card:hover,.hero>img:hover,nav a:hover,.langs a:hover,footer a:hover,.btn:hover{transform:none}
-.card:hover img{transform:none}}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-*,*::before,*::after{transition:none!important;animation:none!important}
-.card:hover,.hero>img:hover,.btn:hover{transform:none}}
-@media print{
-header{position:static}nav,.langs,footer a,.skip{display:none}
-body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+:root{--cream:#FAF3E7;--paper:#FFFDF8;--sage:#5F7055;--sage2:#7A8B6F;--deep:#3E4D38;--ink:#263440;--body:#5A5955;--radius:26px;--shadow:0 24px 60px rgba(62,77,56,.14);--shadow2:0 10px 30px rgba(62,77,56,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--body);font:400 17px/1.65 ui-sans-system,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-decoration:none}a:visited{text-decoration:none}:focus-visible{outline:3px solid var(--sage2);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--sage);color:#fff;padding:12px 18px;border-radius:999px;z-index:99}
+header{position:sticky;top:14px;z-index:50;max-width:1240px;margin:14px auto 0;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:rgba(255,253,248,.82);backdrop-filter:blur(18px);border-radius:999px;box-shadow:var(--shadow2)}
+header img{height:52px;width:auto;display:block}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:11px 18px;border-radius:999px;font-weight:650;color:var(--deep);transition:.25s}nav a:hover{background:var(--sage);color:#fff;transform:translateY(-1px)}nav a[aria-current]{background:var(--sage);color:#fff}
+main{max-width:1240px;margin:0 auto;padding:28px 22px 90px}
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:72px 64px;border-radius:40px;background:radial-gradient(600px 420px at 88% 12%,rgba(122,139,111,.38),transparent 65%),radial-gradient(520px 380px at 4% 96%,rgba(95,112,85,.20),transparent 65%),linear-gradient(135deg,#FFFDF8,#F1E8D5);box-shadow:var(--shadow)}
+.hero h1{font:600 clamp(52px,7vw,92px)/.98 Georgia,"Iowan Old Style",Palatino,serif;color:var(--sage);margin:0 0 22px;letter-spacing:-.02em}
+.hero p,.lede{font-size:clamp(19px,2.2vw,24px);max-width:34ch;margin:0 0 32px}
+.hero>img{width:min(430px,100%);height:auto;aspect-ratio:1;object-fit:cover;border-radius:32px;box-shadow:0 34px 70px rgba(38,52,64,.28);transform:rotate(2deg);transition:.4s}.hero>img:hover{transform:rotate(0) scale(1.015)}
+.btn,.card a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--sage);color:#fff!important;font-weight:700;transition:.25s;box-shadow:0 12px 26px rgba(95,112,85,.28)}
+.btn:hover,.card a:hover{background:var(--deep);transform:translateY(-2px)}.btn.alt{background:var(--paper);color:var(--sage)!important;box-shadow:inset 0 0 0 2px var(--sage);margin-left:10px}
+.langs{margin:26px 0 8px;padding:22px 28px;border-radius:999px;background:var(--sage);color:#fff;display:flex;align-items:center;gap:12px;flex-wrap:wrap;box-shadow:var(--shadow2)}
+.langs span{font-weight:700;margin-right:6px}.langs a{color:#fff;padding:10px 20px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:650;transition:.25s}.langs a:hover{background:#fff;color:var(--sage)}
+section{margin-top:76px}h1{font:600 clamp(42px,5.5vw,68px)/1.05 Georgia,Palatino,serif;color:var(--sage);margin:28px 0 14px;letter-spacing:-.015em}
+h2{font:600 clamp(34px,4.4vw,52px)/1.1 Georgia,Palatino,serif;color:var(--sage);margin:0 0 30px}h2 a{color:var(--sage)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(218px,1fr));gap:34px 26px}
+.card{display:flex;flex-direction:column;background:transparent;border-radius:var(--radius);transition:.35s}
+.card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:24px;box-shadow:0 18px 42px rgba(38,52,64,.20);transition:.35s}
+.card:hover{transform:translateY(-8px)}.card:hover img{box-shadow:0 30px 60px rgba(38,52,64,.28)}
+.card>div{display:flex;flex-direction:column;flex:1;padding:18px 4px 0}
+.cat{margin:0 0 8px;color:var(--sage2);font-size:13px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.card h3{font:600 23px/1.25 Georgia,Palatino,serif;color:var(--sage);margin:0 0 16px}
+.card p{margin:0 0 14px}.card a{margin-top:auto;width:100%;padding:13px 16px;text-align:center}
+.crumb,.back{display:inline-flex;padding:10px 18px;border-radius:999px;background:var(--paper);box-shadow:var(--shadow2);font-weight:700;margin-top:18px}
+.free{margin-top:84px;padding:64px;border-radius:40px;background:linear-gradient(135deg,var(--deep),var(--sage2));color:#fff;box-shadow:var(--shadow)}
+.free h2{color:#fff}.free .btn{background:#fff;color:var(--sage)!important}
+footer{max-width:1240px;margin:0 auto 28px;padding:38px;border-radius:36px;background:var(--deep);color:#EAF0E4;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff;padding:11px 20px;border-radius:999px;background:rgba(255,255,255,.14);font-weight:650}footer a:hover{background:#fff;color:var(--deep)}
+@media(max-width:820px){header{border-radius:28px;justify-content:center}main{padding:18px 14px 64px}.hero{grid-template-columns:1fr;padding:44px 28px;text-align:left}.hero>img{margin:0 auto}.langs{border-radius:28px}.free{padding:40px 26px}.btn.alt{margin:10px 0 0}}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,1fr);gap:26px 16px}.card h3{font-size:19px}nav a{padding:9px 13px}header img{height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+section>p>a{display:inline-flex;padding:10px 18px;border-radius:999px;background:var(--paper);box-shadow:var(--shadow2);font-weight:700}section>p>a::before{content:"\2190\00a0"}footer p{flex:1 1 100%;margin:0 0 6px}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "TDAH Adulto, Sem Rótulos", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Audiobook", "name": "Comece aqui — Diagnóstico Tardio de TDAH (grátis)", "inLanguage": "pt", "url": "https://payhip.com/b/x7aAm"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Audiobook", "name": "Diagnóstico Tardio de TDAH", "inLanguage": "pt", "url": "https://payhip.com/b/6L1HB"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Audiobook", "name": "Procrastinação e TDAH Adulto", "inLanguage": "pt", "url": "https://payhip.com/b/vW7hB"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Audiobook", "name": "TDAH e Ansiedade", "inLanguage": "pt", "url": "https://payhip.com/b/ow9mZ"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Audiobook", "name": "TDAH em Mulheres", "inLanguage": "pt", "url": "https://payhip.com/b/jkiIh"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Audiobook", "name": "TDAH Adulto, Sem Rótulos — Série completa (4 livros)", "inLanguage": "pt", "url": "https://payhip.com/b/i0ngC"}}]}</script></head><body><a class="skip" href="#main">Ir para o conteúdo</a>
 <header><a href="../../"><img alt="The Listening Shelf audiobooks logo" src="../../assets/logo.png" width="600" height="161"></a>
 <nav aria-label="Main"><a href="../../en/">English</a><a href="../../fr/">Français</a><a href="../../pt/" aria-current="page">Português</a><a href="../../es/">Español</a><a href="https://payhip.com/thelisteningshelf">Store</a></nav></header>
